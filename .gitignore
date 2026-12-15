@@ -1,0 +1,10 @@
+# Rendered test videos and audio are large and regenerable
+test-output/
+
+# macOS and Python noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local Claude Code state
+.claude/settings.local.json
