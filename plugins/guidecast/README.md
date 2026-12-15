@@ -27,7 +27,7 @@ In Claude Code: "Use the guidecast skill to make a split-screen instruction vide
 
 ## Requirements
 
-macOS, Python 3.11+, optionally ffmpeg 7.1+ on PATH (a bundled copy is installed otherwise). No admin rights; packages are installed into per-session folders only, hash-locked.
+macOS only (setup stops on any other OS), Python 3.11+, optionally ffmpeg 7.1+ on PATH (a bundled copy is installed otherwise). No admin rights; packages are installed into per-session folders only, hash-locked.
 
 ## Layout
 

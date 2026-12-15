@@ -1,5 +1,5 @@
 #!/bin/bash
-# GuideCast setup (macOS / Linux).
+# GuideCast setup (macOS only).
 #
 #   setup.sh --pylib DIR [--voice DIR] [--python PYTHON]
 #
@@ -8,6 +8,18 @@
 # Nothing is installed system-wide and no admin rights are needed.
 # Stops on the first checksum mismatch.
 set -euo pipefail
+
+# --- platform guard ----------------------------------------------------------
+# The offline voices use the macOS `say` command, Hindi text is shaped with the
+# Kohinoor Devanagari system font, and the voice sandbox is written for macOS.
+# On any other OS the failure would otherwise surface late and cryptically.
+if [ "${GUIDECAST_SKIP_OS_CHECK:-}" != "1" ] && [ "$(uname -s)" != "Darwin" ]; then
+  echo "setup.sh: GuideCast runs on macOS only (this is $(uname -s))." >&2
+  echo "  The offline voices need the macOS 'say' command and the Hindi text" >&2
+  echo "  shaping needs the Kohinoor Devanagari font; neither exists here." >&2
+  echo "  Run this skill in Claude Code on a Mac." >&2
+  exit 3
+fi
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SKILL="$(dirname "$HERE")"

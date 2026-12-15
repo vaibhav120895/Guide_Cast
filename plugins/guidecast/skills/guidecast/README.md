@@ -4,7 +4,7 @@ GuideCast turns a demo recording plus its `.vtt` transcript into a split-screen 
 
 ## Requirements (macOS build)
 
-- macOS 12+ on Apple silicon or Intel; Python 3.11+ (`setup.sh` picks `python3.13`, `3.12`, `3.11` or `python3` in that order, or pass `--python`).
+- macOS only: `setup.sh` stops with exit code 3 on any other OS (`say`, the Kohinoor font and the voice sandbox are macOS-specific). macOS 12+ on Apple silicon or Intel; Python 3.11+ (`setup.sh` picks `python3.13`, `3.12`, `3.11` or `python3` in that order, or pass `--python`).
 - ffmpeg 7.1+ on PATH is preferred; otherwise the binary bundled in `imageio-ffmpeg` is used (`common.ffmpeg()` prints which one and warns below 7.1). The bundle has no `ffprobe`; stream info then comes from ffmpeg's banner.
 - Fonts: Georgia (display) and Roboto (body) are preferred; Arial is the body fallback. `setup.sh` reports whether Roboto is installed. Hindi (`LANG = "hi"`) uses Kohinoor Devanagari, then Devanagari MT (both ship with macOS). No logo is ever drawn; ask for an approved file.
 - Offline voice: the built-in `say` command (`say:Samantha` by default, `say:Lekha` for Hindi; `tts.py --list-voices`).

@@ -6,7 +6,7 @@ GuideCast makes a split-screen instruction video from a screen or meeting record
 
 - **The recording**: a local `.mp4`, `.mov`, `.mkv` or `.webm` (Teams and Zoom exports work).
 - **The transcript**: the `.vtt` file from the same meeting.
-- **A Mac** with Python 3.11 or newer (`python3 --version`). ffmpeg is optional: a bundled copy is installed if none is found. Nothing is installed system-wide and no admin password is needed.
+- **A Mac** with Python 3.11 or newer (`python3 --version`). The skill does not run on Linux or Windows, and setup says so plainly if you try. ffmpeg is optional: a bundled copy is installed if none is found. Nothing is installed system-wide and no admin password is needed.
 - About 10 minutes for a 15-minute demo: most of it is you reading and approving the text.
 
 ## About the voice (read this)

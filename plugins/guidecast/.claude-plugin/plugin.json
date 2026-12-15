@@ -1,6 +1,6 @@
 {
   "name": "guidecast",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Turn a demo recording and its transcript into a split-screen instruction video with synced step bullets and a natural voiceover. Only the narration text you approve leaves the machine.",
   "author": {
     "name": "GuideCast maintainers"
