@@ -6,16 +6,16 @@ Only the narration text you approve leaves the machine, sent to Microsoft's spee
 
 ## Install
 
-From the GuideCast repository on GitHub (replace `<owner>/<repo>`), on any Mac with Claude Code:
+From the GuideCast repository on GitHub, on any Mac with Claude Code:
 
 ```
-/plugin install guidecast --marketplace <owner>/<repo>
+/plugin install guidecast --marketplace vaibhav120895/Guide_Cast
 ```
 
 or from a terminal:
 
 ```
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add vaibhav120895/Guide_Cast
 claude plugin install guidecast@guidecast
 ```
 

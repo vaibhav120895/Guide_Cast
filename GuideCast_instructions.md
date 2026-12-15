@@ -6,16 +6,16 @@ The skill is installed at `~/.claude/skills/guidecast`, so it works in any Claud
 
 ## Installing on another Mac
 
-This project is a Claude Code plugin marketplace (manifest in `.claude-plugin/marketplace.json`). Once it is pushed to GitHub, install the skill on any Mac with Claude Code in one step, replacing `<owner>/<repo>` with the GitHub repository:
+This project is a Claude Code plugin marketplace (manifest in `.claude-plugin/marketplace.json`). Once it is pushed to GitHub, install the skill on any Mac with Claude Code in one step:
 
 ```
-/plugin install guidecast --marketplace <owner>/<repo>
+/plugin install guidecast --marketplace vaibhav120895/Guide_Cast
 ```
 
 or from a terminal:
 
 ```
-claude plugin marketplace add <owner>/<repo>
+claude plugin marketplace add vaibhav120895/Guide_Cast
 claude plugin install guidecast@guidecast
 ```
 
